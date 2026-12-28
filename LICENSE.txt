@@ -1,12 +1,12 @@
 SubMaster License
 
-Copyright (c) 2026 SubMaster author. All rights reserved.
+Copyright (c) 2026 sahand363 (https://github.com/sahand363). All rights reserved.
 
 SubMaster is proprietary, paid software. The release binaries in this
 repository may be downloaded and used only by holders of a valid SubMaster
 license or subscription, and only while that license or subscription is valid.
 
-You may not, without the author's written permission:
+You may not, without the copyright holder's written permission:
 
   1. Redistribute, share, sell, rent, or sublicense the software or any copy
      of it.
@@ -17,8 +17,8 @@ The install.sh and relay.sh scripts in this repository may be used only to
 install and run SubMaster under a valid license.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
 OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
 
-The author may change these terms at any time. Continued use of the software
+The copyright holder may change these terms at any time. Continued use of the software
 means acceptance of the terms in effect at that time.
